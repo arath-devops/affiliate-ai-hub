@@ -88,7 +88,9 @@ Recommend:
 
 # Opportunity Score
 
-Evaluate every product using:
+Use the scoring methodology defined in:
+
+docs/product-scoring-framework.md
 
 ## Demand (0-25)
 
